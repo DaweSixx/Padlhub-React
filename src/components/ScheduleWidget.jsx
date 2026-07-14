@@ -6,7 +6,7 @@ const ScheduleWidget = () => {
   useEffect(() => {
     // Создаем элемент скрипта для динамической загрузки виджета Padlhub
     const script = document.createElement('script');
-    script.src = "/storage/v1/object/public/widgets/e228b563-e5bd-42ec-8742-3cd0069ae9f8.js";
+    script.src = `${import.meta.env.BASE_URL}/storage/v1/object/public/widgets/e228b563-e5bd-42ec-8742-3cd0069ae9f8.js`;
     script.async = true;
 
     // Важно: перенеси сам файл виджета в папку public/storage/v1/object/public/widgets/...
